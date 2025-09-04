@@ -1,0 +1,96 @@
+===========================================
+ADISHTU WEBSITE - IMAGE REQUIREMENTS
+===========================================
+
+IMPORTANT: Save all images in the folder: public/assets/
+
+===========================================
+HERO SECTION IMAGES
+===========================================
+Filename: energy-bars-banner.jpg
+Description: Main banner image showing Adishtu energy bars
+Size: Recommended 1200x600px or larger
+Usage: Hero section background banner
+
+===========================================
+PRODUCT IMAGES (All should be 400x300px or larger)
+===========================================
+Filename: strawberry-bar.jpg
+Description: Strawberry Energy Bar product image
+Usage: Product card in shop section
+
+Filename: fig-apricot-bar.jpg
+Description: Fig & Apricot Energy Bar product image
+Usage: Product card in shop section
+
+Filename: peanut-bar.jpg
+Description: Peanut Energy Bar product image
+Usage: Product card in shop section
+
+Filename: coffee-bar.jpg
+Description: Coffee Energy Bar product image
+Usage: Product card in shop section
+
+Filename: cranberry-bar.jpg
+Description: Cranberry Energy Bar product image
+Usage: Product card in shop section
+
+Filename: mixed-pack.jpg
+Description: Mixed Pack Energy Bars product image
+Usage: Product card in shop section
+
+===========================================
+ABOUT SECTION IMAGES
+===========================================
+Filename: about-image.jpg
+Description: Image representing Adishtu company/energy bars
+Size: Recommended 500x400px or larger
+Usage: About section right side image
+
+===========================================
+IMAGE FORMAT REQUIREMENTS
+===========================================
+- File Format: JPG or PNG
+- Quality: High quality, clear images
+- Background: Clean, professional backgrounds
+- Lighting: Good lighting to show product details
+- Branding: Include Adishtu branding if possible
+
+===========================================
+FOLDER STRUCTURE
+===========================================
+Your project should have this structure:
+landing/
+├── public/
+│   └── assets/           ← PUT ALL IMAGES HERE
+│       ├── energy-bars-banner.jpg
+│       ├── strawberry-bar.jpg
+│       ├── fig-apricot-bar.jpg
+│       ├── peanut-bar.jpg
+│       ├── coffee-bar.jpg
+│       ├── cranberry-bar.jpg
+│       ├── mixed-pack.jpg
+│       └── about-image.jpg
+├── src/
+│   ├── components/
+│   └── app/
+
+===========================================
+STEPS TO ADD IMAGES:
+===========================================
+1. Save all images in: landing/public/assets/
+2. Make sure filenames match exactly (case-sensitive)
+3. Restart your development server if needed
+4. Images will automatically appear on the website
+
+===========================================
+TROUBLESHOOTING:
+===========================================
+If images don't show:
+- Check file paths are correct
+- Ensure filenames match exactly
+- Verify images are in public/assets/ folder
+- Check file permissions
+- Restart development server
+
+===========================================

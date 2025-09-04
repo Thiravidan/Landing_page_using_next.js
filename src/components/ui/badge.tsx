@@ -1,0 +1,17 @@
+import * as React from "react"
+import { cn } from "@/lib/utils"
+
+export interface BadgeProps extends React.HTMLAttributes<HTMLDivElement> {
+  variant?: "default" | "secondary" | "destructive" | "outline"
+}
+
+export function Badge({ className, variant = "default", ...props }: BadgeProps) {
+  const base = "inline-flex items-center rounded-full text-xs font-medium px-2.5 py-1"
+  const variants: Record<NonNullable<BadgeProps["variant"]>, string> = {
+    default: "bg-green-600 text-white",
+    secondary: "bg-green-100 text-green-700",
+    destructive: "bg-red-600 text-white",
+    outline: "border border-green-300 text-green-700",
+  }
+  return <div className={cn(base, variants[variant], className)} {...props} />
+}
