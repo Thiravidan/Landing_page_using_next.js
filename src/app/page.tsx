@@ -7,6 +7,7 @@ import MissionSection from "@/components/MissionSection";
 import FAQSection from "@/components/FAQSection";
 import ContactSection from "@/components/ContactSection";
 import Footer from "@/components/Footer";
+import DebugCart from "@/components/DebugCart";
 
 export default function Home() {
   return (
@@ -20,6 +21,7 @@ export default function Home() {
       <FAQSection />
       <ContactSection />
       <Footer />
+      <DebugCart />
     </div>
   );
 }
