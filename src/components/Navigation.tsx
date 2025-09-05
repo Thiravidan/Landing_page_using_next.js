@@ -13,7 +13,7 @@ export default function Navigation() {
               ["HOME", "#home"],
               ["SHOP", "#shop"],
               ["ABOUT", "#about"],
-              ["BLOGS", "#blogs"],
+              ["BLOGS", "/blogs"],
               ["CONTACT", "#contact"],
             ].map(([label, href]) => (
               <a
